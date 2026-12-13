@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d1016">
+<title>芸芸众生 · 三维场景集</title>
+<meta name="description" content="《芸芸众生》同人 MV 三维场景集。65 镜、两处黑河视角、五种镜中花。可旋转查看三维模型、播放运镜、下载 GLB。">
+<meta property="og:image" content="https://roseofcyan-cyber.github.io/biman-3d-gallery/art/S15.jpg">
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<header><div class="bar wrap">
+<a class="brand" href="#top"><svg viewBox="-28 -28 56 56" aria-hidden="true"><g id="petal"><path d="M0 -24 7 -13 0 0 -7 -13Z M0 -24 0 0"/></g><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/><circle r="26" opacity=".4"/></svg>镜中的五次盛放</a>
+<nav><a href="#gallery">逐镜浏览</a><a href="#models">模型下载</a><a href="https://github.com/roseofcyan-cyber/biman-3d-gallery" target="_blank" rel="noopener">GitHub ↗</a></nav>
+</div></header>
+<main id="top">
+<section class="hero" aria-label="精选场景">
+<div id="pictures"></div>
+<div class="wrap intro">
+<div><span class="lead">美少女万华镜　 /　 同人 MV 三维场景集</span>
+<h1>芸芸众生</h1>
+<p id="excerpt"></p>
+<button class="enter" id="enter">进入场景 <span>↗</span></button></div>
+<div class="switch"><div><small id="shot"></small><strong id="label"></strong></div><button aria-label="上一幅" id="prev">‹</button><button aria-label="下一幅" id="next">›</button></div>
+</div></section>
+<section id="gallery" class="wrap block">
+<div class="heading"><div><div class="eyebrow">SCENE INDEX　/　01</div><h2>逐镜浏览 <span id="total">67</span></h2></div>
+<label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15 L22 22"/></svg><input id="query" type="search" aria-label="搜索镜号、场景或花名" placeholder="搜索镜号、场景或花名"></label></div>
+<div class="filters" id="filters" aria-label="按章节筛选"></div>
+<div id="grid"></div><p id="empty" hidden>没有符合的镜头。<button id="clear">显示全部</button></p>
+<noscript>请启用 JavaScript 浏览，或直接打开 <a href="./view/S15.html">第十五镜</a>。</noscript>
+</section>
+<section id="models" class="wrap block">
+<div class="eyebrow">GLB DOWNLOADS　/　02</div><h2>模型下载</h2>
+<p class="description">点击花名下载单独的花模，点击章节下载该组场景。解压后可用支持 glTF 2.0 的软件打开。动态光影、雾和镜面效果请在交互场景中查看。</p>
+<div id="flora"></div><div id="bundles"></div>
+<a class="checksum" href="https://github.com/roseofcyan-cyber/biman-3d-gallery/releases/tag/v1.0.0">全部资源与 SHA-256 校验值 ↗</a></section>
+</main>
+<footer class="wrap">《美少女万华镜》非官方同人作品，含系列结局意象。原作相关权利归各自权利人所有。<span>Three.js　 /　 WebGL 2</span></footer>
+<dialog id="viewer"><div class="tools"><button id="close">×　返回画廊</button><div><button id="earlier">‹　上一镜</button><button id="later">下一镜　›</button><a id="single" target="_blank" rel="noopener">独立打开 ↗</a></div></div><div id="stage"></div></dialog>
+<script src="shots.js"></script><script src="gallery.js"></script>
+</body></html>
